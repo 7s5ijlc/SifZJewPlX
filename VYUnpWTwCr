@@ -1,0 +1,13 @@
+import random
+
+list_of_colors = ["red", "blue", "green", "yellow", "orange", "purple"]
+chosen_color = random.choice(list_of_colors)
+
+if chosen_color == "red":
+    print("The chosen color is red")
+elif chosen_color == "blue":
+    print("The chosen color is blue")
+elif chosen_color == "green":
+    print("The chosen color is green")
+else:
+    print("The chosen color is not red, blue, or green")
